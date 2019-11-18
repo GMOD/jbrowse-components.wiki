@@ -14,9 +14,21 @@ A View is a self-contained visualization of data. Many views have tracks (Linear
 
 A data adapter produces data (usually genome features, but not necessarily) that is consumed by other things. Examples of data adapters include the VcfTabixAdapter that reads features from Tabix-indexed VCF files, the BamAdapter that reads features from BAM files, and the SPARQLAdapter that reads features from SPARQL endpoints.
 
+### Examples of data adapters
+* VcfTabixAdapter
+* BamAdapter
+* BigBedAdapter
+* SPARQLAdapter
+
 ## Connections
 
-A connection is a package of track configurations, usually loaded from a remote source of configuration information such as a UCSC track hub or a JBrowse v1 installation.
+A connection is a package of track configurations, usually loaded from a remote source of configuration information such as a UCSC Track Hub or a JBrowse v1 installation.
+
+### Examples of connections
+
+* JBrowse1Connection
+* UCSCTrackHubConnection
+* TheTrackHubRegistryConnection
 
 ## Renderers
 
@@ -28,7 +40,14 @@ Many of the renderers in JBrowse 2 are ServerSideRenderers, which do their data 
 
 A track is a visualization of the data in a data adapter, drawn with a certain renderer. It is basically the "glue" that allows the results of a renderer to be displayed inside a view. Most tracks have a fixed kind of renderer and are configurable to use many different data adapters.
 
+### Examples of tracks
+* BasicTrack for LinearGenomeView
+* StructuralVariantChordTrack for CircularView
+
 ## Drawer Widgets
+
+
+
 ## Menu Bars
 
 
