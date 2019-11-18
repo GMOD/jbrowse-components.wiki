@@ -2,16 +2,33 @@ This is an overview of how JBrowse 2 plugins work, and how to write them.
 
 # Plugins
 
-A plugin is a package of "pluggable types", which are the fundamental building blocks that are used to build JBrowse applications.
+A plugin is a package of "pluggable element types", which are the fundamental building blocks that are used to build JBrowse applications.
 
-# Pluggable Types
+# Pluggable Element Types
 
 ## Views
-a self-contained visualization of data. Many views have tracks (LinearGenomeView, CircularView), but some do not (SpreadsheetView). Some views contain other views within themselves. For example, BreakpointSplitView contains two or more LinearGenomeViews that it draws connections between.
+
+A View is a self-contained visualization of data. Many views have tracks (LinearGenomeView, CircularView), but some do not (SpreadsheetView). Some views contain other views within themselves. For example, BreakpointSplitView contains two or more LinearGenomeViews and displays connections between them.
 
 ## Data adapters (Adapters)
+
+A data adapter produces data (usually genome features, but not necessarily) that is consumed by other things. Examples of data adapters include the VcfTabixAdapter that reads features from Tabix-indexed VCF files, the BamAdapter that reads features from BAM files, and the SPARQLAdapter that reads features from SPARQL endpoints.
+
 ## Connections
-## Tracks 
+
+A connection is a package of track configurations, usually loaded from a remote source of configuration information such as a UCSC track hub or a JBrowse v1 installation.
+
 ## Renderers
+
+A renderer produces a visualization of a set of data. It fetches data from a data adapter and produces a React element that visualizes that data.
+
+Many of the renderers in JBrowse 2 are ServerSideRenderers, which do their data fetching and visualization work outside the main JavaScript process in a worker process (most often a Web Worker, but other worker types are supported).
+
+## Tracks
+
+A track is a visualization of the data in a data adapter, drawn with a certain renderer. It is basically the "glue" that allows the results of a renderer to be displayed inside a view. Most tracks have a fixed kind of renderer and are configurable to use many different data adapters.
+
 ## Drawer Widgets
 ## Menu Bars
+
+
