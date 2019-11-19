@@ -67,3 +67,7 @@ A track is a visualization of the data in a data adapter, drawn with a certain r
 ## Menu Bars
 
 
+# Structure of a Plugin
+
+TODO
+
