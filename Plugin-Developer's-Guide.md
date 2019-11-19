@@ -4,6 +4,8 @@ This is an overview of how JBrowse 2 plugins work, and how to write them.
 
 A plugin is primarily a bundle of "pluggable element types", which are the fundamental building blocks of JBrowse applications (such as JBrowse Desktop, JBrowse Embedded, etc).
 
+Plugins all share a common architecture and plugin loading system, but a given plugin does not have to be designed to work in all JBrowse applications. Plugins are reusable packages that can be integrated in different ways to build applications.
+
 # Pluggable Element Types
 
 ## Views
