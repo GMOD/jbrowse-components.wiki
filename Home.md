@@ -6,8 +6,8 @@ We have the beginnings of some developer documentation here. It might move to so
 
 * Plugins
 * Pluggable Elements
-** Connections
-** Views
-** Tracks
-** Renderers
-** Adapters
+  * Connections
+  * Views
+  * Tracks
+  * Renderers
+  * Adapters
