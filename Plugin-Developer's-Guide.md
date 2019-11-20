@@ -62,7 +62,15 @@ A track is a visualization of the data in a data adapter, drawn with a certain r
 
 ## Drawer Widgets
 
+A drawer widget is a UI element that lives in the "side drawer" of some JBrowse apps, such as JBrowse Desktop.
 
+### Examples of drawer widgets
+* BaseFeatureDrawerWidget - displays basic feature details
+* VariantFeatureDrawerWidget - variant-specific version of feature details 
+* AlignmentsFeatureDrawerWidget - alignment-specific version of feature details
+* HierarchicalTrackSelectorDrawerWidget - turns tracks on and off in the view it's bound to
+* AddTrackDrawerWidget - wizard-like stepper UI for adding tracks to a dataset
+* AddConnectionDrawerWidget - wizard-like stepper UI for adding connections to a dataset
 
 ## Menu Bars
 
